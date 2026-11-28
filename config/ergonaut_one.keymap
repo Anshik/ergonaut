@@ -96,7 +96,7 @@
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             label = "PRIVET";
-            zmk,bindings = <&sk LSHIFT &kp G &kp H &kp B &kp D &kp T &kp N>;
+            bindings = <&sk LSHIFT &kp G &kp H &kp B &kp D &kp T &kp N>;
             wait-ms = <30>;
             tap-ms = <40>;
         };
