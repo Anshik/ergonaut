@@ -42,6 +42,18 @@
             timeout-ms = <30>;
         };
 
+        semicolon-rus {
+            bindings = <&kp LS(NUMBER_4)>;
+            key-positions = <16 17>;
+            timeout-ms = <30>;
+        };
+
+        exclamation-rus {
+            bindings = <&kp LS(NUMBER_1)>;
+            key-positions = <8 9>;
+            timeout-ms = <30>;
+        };
+
         right_par {
             bindings = <&kp RIGHT_PARENTHESIS>;
             key-positions = <19 20>;
@@ -52,11 +64,6 @@
             bindings = <&kp CAPS>;
             key-positions = <13 14>;
             timeout-ms = <30>;
-        };
-
-        lang_right {
-            bindings = <&kp CAPS>;
-            key-positions = <21 22>;
         };
 
         double_quote {
@@ -75,6 +82,23 @@
             bindings = <&kp LS(NUMBER_6)>;
             key-positions = <18 19>;
             timeout-ms = <30>;
+        };
+
+        privet {
+            bindings = <&privet>;
+            key-positions = <21 22>;
+            timeout-ms = <30>;
+        };
+    };
+
+    macros {
+        privet: privet {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            label = "PRIVET";
+            zmk,bindings = <&sk LSHIFT &kp G &kp H &kp B &kp D &kp T &kp N>;
+            wait-ms = <30>;
+            tap-ms = <40>;
         };
     };
 

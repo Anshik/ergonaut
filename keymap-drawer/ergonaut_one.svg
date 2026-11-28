@@ -323,32 +323,38 @@ path.combo { stroke: #7f7f7f; }
 <text x="224" y="88" class="combo tap">(</text>
 </g>
 <g class="combo combopos-1">
+<rect rx="6" ry="6" x="266" y="82" width="28" height="26" class="combo"/>
+<text x="280" y="94" class="combo tap">Sft+4</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="658" y="18" width="28" height="26" class="combo"/>
+<text x="672" y="32" class="combo tap">Sft+1</text>
+</g>
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="602" y="74" width="28" height="26" class="combo"/>
 <text x="616" y="88" class="combo tap">)</text>
 </g>
-<g class="combo combopos-2">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="98" y="85" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">
 <tspan x="112" dy="-0.6em">Caps</tspan><tspan x="112" dy="1.2em">Lock</tspan>
 </text>
 </g>
-<g class="combo combopos-3">
-<rect rx="6" ry="6" x="714" y="85" width="28" height="26" class="combo"/>
-<text x="728" y="98" class="combo tap">
-<tspan x="728" dy="-0.6em">Caps</tspan><tspan x="728" dy="1.2em">Lock</tspan>
-</text>
-</g>
-<g class="combo combopos-4">
+<g class="combo combopos-5">
 <rect rx="6" ry="6" x="98" y="29" width="28" height="26" class="combo"/>
 <text x="112" y="42" class="combo tap">Sft+2</text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="602" y="18" width="28" height="26" class="combo"/>
 <text x="616" y="32" class="combo tap">Sft+7</text>
 </g>
-<g class="combo combopos-6">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="546" y="82" width="28" height="26" class="combo"/>
 <text x="560" y="94" class="combo tap">Sft+6</text>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="714" y="85" width="28" height="26" class="combo"/>
+<text x="728" y="98" class="combo tap">&amp;privet</text>
 </g>
 </g>
 </g>
@@ -531,32 +537,38 @@ path.combo { stroke: #7f7f7f; }
 <text x="224" y="88" class="combo tap">(</text>
 </g>
 <g class="combo combopos-1">
+<rect rx="6" ry="6" x="266" y="82" width="28" height="26" class="combo"/>
+<text x="280" y="94" class="combo tap">Sft+4</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="658" y="18" width="28" height="26" class="combo"/>
+<text x="672" y="32" class="combo tap">Sft+1</text>
+</g>
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="602" y="74" width="28" height="26" class="combo"/>
 <text x="616" y="88" class="combo tap">)</text>
 </g>
-<g class="combo combopos-2">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="98" y="85" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">
 <tspan x="112" dy="-0.6em">Caps</tspan><tspan x="112" dy="1.2em">Lock</tspan>
 </text>
 </g>
-<g class="combo combopos-3">
-<rect rx="6" ry="6" x="714" y="85" width="28" height="26" class="combo"/>
-<text x="728" y="98" class="combo tap">
-<tspan x="728" dy="-0.6em">Caps</tspan><tspan x="728" dy="1.2em">Lock</tspan>
-</text>
-</g>
-<g class="combo combopos-4">
+<g class="combo combopos-5">
 <rect rx="6" ry="6" x="98" y="29" width="28" height="26" class="combo"/>
 <text x="112" y="42" class="combo tap">Sft+2</text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="602" y="18" width="28" height="26" class="combo"/>
 <text x="616" y="32" class="combo tap">Sft+7</text>
 </g>
-<g class="combo combopos-6">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="546" y="82" width="28" height="26" class="combo"/>
 <text x="560" y="94" class="combo tap">Sft+6</text>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="714" y="85" width="28" height="26" class="combo"/>
+<text x="728" y="98" class="combo tap">&amp;privet</text>
 </g>
 </g>
 </g>
@@ -747,32 +759,38 @@ path.combo { stroke: #7f7f7f; }
 <text x="224" y="88" class="combo tap">(</text>
 </g>
 <g class="combo combopos-1">
+<rect rx="6" ry="6" x="266" y="82" width="28" height="26" class="combo"/>
+<text x="280" y="94" class="combo tap">Sft+4</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="658" y="18" width="28" height="26" class="combo"/>
+<text x="672" y="32" class="combo tap">Sft+1</text>
+</g>
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="602" y="74" width="28" height="26" class="combo"/>
 <text x="616" y="88" class="combo tap">)</text>
 </g>
-<g class="combo combopos-2">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="98" y="85" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">
 <tspan x="112" dy="-0.6em">Caps</tspan><tspan x="112" dy="1.2em">Lock</tspan>
 </text>
 </g>
-<g class="combo combopos-3">
-<rect rx="6" ry="6" x="714" y="85" width="28" height="26" class="combo"/>
-<text x="728" y="98" class="combo tap">
-<tspan x="728" dy="-0.6em">Caps</tspan><tspan x="728" dy="1.2em">Lock</tspan>
-</text>
-</g>
-<g class="combo combopos-4">
+<g class="combo combopos-5">
 <rect rx="6" ry="6" x="98" y="29" width="28" height="26" class="combo"/>
 <text x="112" y="42" class="combo tap">Sft+2</text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="602" y="18" width="28" height="26" class="combo"/>
 <text x="616" y="32" class="combo tap">Sft+7</text>
 </g>
-<g class="combo combopos-6">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="546" y="82" width="28" height="26" class="combo"/>
 <text x="560" y="94" class="combo tap">Sft+6</text>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="714" y="85" width="28" height="26" class="combo"/>
+<text x="728" y="98" class="combo tap">&amp;privet</text>
 </g>
 </g>
 </g>
@@ -955,32 +973,38 @@ path.combo { stroke: #7f7f7f; }
 <text x="224" y="88" class="combo tap">(</text>
 </g>
 <g class="combo combopos-1">
+<rect rx="6" ry="6" x="266" y="82" width="28" height="26" class="combo"/>
+<text x="280" y="94" class="combo tap">Sft+4</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="658" y="18" width="28" height="26" class="combo"/>
+<text x="672" y="32" class="combo tap">Sft+1</text>
+</g>
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="602" y="74" width="28" height="26" class="combo"/>
 <text x="616" y="88" class="combo tap">)</text>
 </g>
-<g class="combo combopos-2">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="98" y="85" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">
 <tspan x="112" dy="-0.6em">Caps</tspan><tspan x="112" dy="1.2em">Lock</tspan>
 </text>
 </g>
-<g class="combo combopos-3">
-<rect rx="6" ry="6" x="714" y="85" width="28" height="26" class="combo"/>
-<text x="728" y="98" class="combo tap">
-<tspan x="728" dy="-0.6em">Caps</tspan><tspan x="728" dy="1.2em">Lock</tspan>
-</text>
-</g>
-<g class="combo combopos-4">
+<g class="combo combopos-5">
 <rect rx="6" ry="6" x="98" y="29" width="28" height="26" class="combo"/>
 <text x="112" y="42" class="combo tap">Sft+2</text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="602" y="18" width="28" height="26" class="combo"/>
 <text x="616" y="32" class="combo tap">Sft+7</text>
 </g>
-<g class="combo combopos-6">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="546" y="82" width="28" height="26" class="combo"/>
 <text x="560" y="94" class="combo tap">Sft+6</text>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="714" y="85" width="28" height="26" class="combo"/>
+<text x="728" y="98" class="combo tap">&amp;privet</text>
 </g>
 </g>
 </g>
@@ -1179,32 +1203,38 @@ path.combo { stroke: #7f7f7f; }
 <text x="224" y="88" class="combo tap">(</text>
 </g>
 <g class="combo combopos-1">
+<rect rx="6" ry="6" x="266" y="82" width="28" height="26" class="combo"/>
+<text x="280" y="94" class="combo tap">Sft+4</text>
+</g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="658" y="18" width="28" height="26" class="combo"/>
+<text x="672" y="32" class="combo tap">Sft+1</text>
+</g>
+<g class="combo combopos-3">
 <rect rx="6" ry="6" x="602" y="74" width="28" height="26" class="combo"/>
 <text x="616" y="88" class="combo tap">)</text>
 </g>
-<g class="combo combopos-2">
+<g class="combo combopos-4">
 <rect rx="6" ry="6" x="98" y="85" width="28" height="26" class="combo"/>
 <text x="112" y="98" class="combo tap">
 <tspan x="112" dy="-0.6em">Caps</tspan><tspan x="112" dy="1.2em">Lock</tspan>
 </text>
 </g>
-<g class="combo combopos-3">
-<rect rx="6" ry="6" x="714" y="85" width="28" height="26" class="combo"/>
-<text x="728" y="98" class="combo tap">
-<tspan x="728" dy="-0.6em">Caps</tspan><tspan x="728" dy="1.2em">Lock</tspan>
-</text>
-</g>
-<g class="combo combopos-4">
+<g class="combo combopos-5">
 <rect rx="6" ry="6" x="98" y="29" width="28" height="26" class="combo"/>
 <text x="112" y="42" class="combo tap">Sft+2</text>
 </g>
-<g class="combo combopos-5">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="602" y="18" width="28" height="26" class="combo"/>
 <text x="616" y="32" class="combo tap">Sft+7</text>
 </g>
-<g class="combo combopos-6">
+<g class="combo combopos-7">
 <rect rx="6" ry="6" x="546" y="82" width="28" height="26" class="combo"/>
 <text x="560" y="94" class="combo tap">Sft+6</text>
+</g>
+<g class="combo combopos-8">
+<rect rx="6" ry="6" x="714" y="85" width="28" height="26" class="combo"/>
+<text x="728" y="98" class="combo tap">&amp;privet</text>
 </g>
 </g>
 </g>

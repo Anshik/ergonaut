@@ -218,11 +218,13 @@ layers:
 combos:
 - p: [16, 15]
   k: (
+- p: [16, 17]
+  k: Sft+4
+- p: [8, 9]
+  k: Sft+1
 - p: [19, 20]
   k: )
 - p: [13, 14]
-  k: Caps Lock
-- p: [21, 22]
   k: Caps Lock
 - p: [1, 2]
   k: Sft+2
@@ -230,3 +232,5 @@ combos:
   k: Sft+7
 - p: [18, 19]
   k: Sft+6
+- p: [21, 22]
+  k: '&privet'
